@@ -1,0 +1,15 @@
+# Dataset (≈73 MB) — downloaded automatically on first training run
+silcam_classification_database/
+
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+
+# MATLAB autosave
+*.asv
+*.m~
+
+# OS
+.DS_Store
